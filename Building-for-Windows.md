@@ -1,4 +1,4 @@
-To build on Windows using the MinGW toolchain, use the `build-win.sh` script. It takes the architecture (`x86` for 32-bit, `x64` for 64-bit) as an argument.
+To build on Windows using the MinGW toolchain, use the `build_win.sh` script. It takes the architecture (`x86` for 32-bit, `x64` for 64-bit) as an argument.
 
 # Prerequisites
 * Clone the repository, or download the zip and extract it.
