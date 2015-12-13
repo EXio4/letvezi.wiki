@@ -7,6 +7,10 @@ File format
 |   *uint32*   |     *uint8*      |                        variable                             |
 +--------------+------------------+-------------------------------------------------------------+
 
+The Magic Number is defined to be **0x13423701**
+
+Everything is encoded as **little-endian**
+
 ----
 Chunk format
 ----
