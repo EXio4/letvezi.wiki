@@ -22,31 +22,32 @@ The program should know how to parse "Blob" depending on the type of the chunk, 
 Chunk types
 ----
 
-High Scores (Type=0x01)
+- High Scores (Type=0x01)
 
-+---------------------+---------+-----+---------+
-|  Number of entries  | Entry 1 | ... | Entry N |      
-+---------------------+---------+-----+---------+
-|  *uint32*           | variable                |
-+---------------------+-------------------------+
+  +---------------------+---------+-----+---------+
+  |  Number of entries  | Entry 1 | ... | Entry N |      
+  +---------------------+---------+-----+---------+
+  |  *uint32*           | variable                |
+  +---------------------+-------------------------+
 
-Where every Entry is defined as
+  Where every Entry is defined as
 
-+-----------+----------+
-|  String   | Points   |
-+-----------+----------+
-| variable  | *uint64* |
-+-----------+----------+
+  +-----------+----------+
+  |  String   | Points   |
+  +-----------+----------+
+  | variable  | *uint64* |
+  +-----------+----------+
 
-----
-User data (Type=0x02)
-----
+- User data (Type=0x02)
 
-+-----------+
-|  String   |
-+-----------+
-| variable  |
-+-----------+
+  +-----------+
+  |  String   |
+  +-----------+
+  | variable  |
+  +-----------+
+
+
+
 
 A **String** is defined as
 
